@@ -22,7 +22,7 @@ sources:
     publisher: Kaden Watch
 ---
 
-Thanko is a Tokyo company known for odd, small appliances. On 25 November 2026 it released a pot-pie maker built around a monster from the Japanese TV series Kaito Sentai Lupinranger VS Patranger. The character is Salmon Shakekistantin, whose catchphrase in episode 45 is, roughly, "Eat salmon at Christmas." The price is 7,480 yen including tax, at time of writing. Thanko says it is a limited-quantity run.
+Thanko is a Tokyo company known for odd, small appliances. On 25 November 2026 it released a pot-pie maker built around a monster from the Japanese TV series Kaito Sentai Lupinranger VS Patranger. The character is Salmon Shakekistantin, who appears in episode 45. Thanko uses his line from that episode, roughly "Eat salmon at Christmas", as the product's message. The price is 7,480 yen including tax, at time of writing. Thanko says it is a limited-quantity run.
 
 ## Specs
 
@@ -45,7 +45,7 @@ Thanko is a Tokyo company known for odd, small appliances. On 25 November 2026 i
 
 The machine itself is simple. You roll out a frozen pie sheet, cut it with the supplied round cutter, add filling, close the lid and wait. Thanko suggests salmon or ready-made stew. Because it bakes two pies at once, you can make two different fillings.
 
-The unusual part is the licence. The body design is based on the villain, the box is modelled on his safe, and the instruction card is styled after the Red Dial Fighter. A web search summary of Japanese coverage mentions a salmon grill from the same series last year. We did not confirm that.
+The unusual part is the licence. The body design is based on the villain, the box is modelled on his safe, and the instruction card is styled after the Red Dial Fighter.
 
 Without the franchise, it is a basic two-cavity pie press. The tie-in is the reason for the price and the limited run.
 

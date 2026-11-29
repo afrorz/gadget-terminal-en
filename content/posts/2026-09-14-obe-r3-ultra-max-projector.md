@@ -26,21 +26,20 @@ It sells on JD.com for 3,999 yuan (at time of writing). IT之家 reports it can 
 
 | | |
 | --- | --- |
-| Panel | Native 1080p LCD, accepts 4K input |
+| Resolution | Native 1080p |
 | Brightness | 1,800 CVIA lumens |
 | Contrast | 40,000:1 |
 | Image size | 40–150 inches, 1.2:1 throw ratio |
 | Gimbal | Z-shaped, 120° vertical / 360° horizontal |
 | Audio | 2.1ch: 2 × 10W + 25W subwoofer, bass down to 43Hz (OBE's figure) |
-| Input lag | 3ms (OBE's figure) |
-| Ports | 2 × HDMI 2.1 (one eARC), USB-A 3.0, 3.5mm audio |
+| Ports | 2 × HDMI 2.1, USB-A 3.0, 3.5mm audio |
 | Wireless | Wi-Fi 6, Bluetooth 5.2 |
 | Weight | about 5.22kg |
 | Price (China) | 3,999 yuan |
 
 ## What it does differently
 
-Gimbal projectors usually trade sound for size. OBE went the other way and built a real subwoofer into the base, with a 1,070cc sound chamber. It also does auto keystone, auto focus and obstacle avoidance with a ToF sensor and a camera. The software is OBE's own OS with AirPlay and Miracast, plus voice search powered by Tencent's Hunyuan AI model.
+Gimbal projectors usually trade sound for size. OBE went the other way and built a real subwoofer into the base, with a 1,070cc sound chamber. It also has obstacle avoidance and HDR10 decoding, according to IT之家. The software is OBE's own AI OS with voice control. We could not confirm the screen-size range, input lag or casting support, because the other source page did not open for us.
 
 ## Can you get it outside China?
 

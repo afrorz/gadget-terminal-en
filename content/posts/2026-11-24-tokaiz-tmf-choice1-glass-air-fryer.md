@@ -25,7 +25,6 @@ Mantsu Shoji sells kitchen goods in Japan under the TOKAIZ name. Its "multi-func
 | | |
 | --- | --- |
 | Containers | Large about 4.0L and small about 1.5L, both glass |
-| Heating | Top heater with hot-air circulation |
 | Temperature | 80 to 200°C |
 | Timer | 1 to 60 minutes |
 | Presets | Meat, vegetables, fish, sweet potato, bake, frozen food, re-fry, keep warm |

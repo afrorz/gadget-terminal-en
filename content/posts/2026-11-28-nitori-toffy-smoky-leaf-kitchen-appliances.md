@@ -31,8 +31,8 @@ Nitori is a Sapporo-based furniture chain that now sells its own electronics. To
 | Price, at time of writing | 7,990 yen | 8,990 yen | 5,490 yen |
 | Power | 500W | 600W | 550W |
 | Size (W x D x H) | About 167 x 220 x 96mm | About 140 x 195 x 300mm | About 235 x 200 x 210mm, with handle |
-| Weight | About 0.97kg | About 1.14kg, without accessories | Not stated in the Nitori release |
-| Cord | About 1.0m | About 0.9m | Not stated in the Nitori release |
+| Weight | About 0.97kg | About 1.14kg, without accessories | About 1.7kg |
+| Cord | About 1.0m | About 0.9m | About 0.85m |
 | Notes | Folds one slice of bread into a half-size sandwich. Removable, washable plates | One-cup drip. Water tank 480ml | Fits one slice. Top and bottom heaters, 15-minute timer |
 
 All three are rated AC 100V, 50/60Hz. Prices include tax.

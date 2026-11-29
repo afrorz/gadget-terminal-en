@@ -39,7 +39,6 @@ Nitori is a Sapporo-based furniture and home goods chain. In mid-November 2026 i
 | Rated power | 650W at 100V, 850W at 240V, per Kaden Watch |
 | Cord | About 1.7m, Type A plug |
 | Colour | White |
-| Warranty | 1 year |
 | Price | 7,990 yen, at time of writing |
 
 ## Why it is interesting

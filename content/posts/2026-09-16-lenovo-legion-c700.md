@@ -22,7 +22,7 @@ sources:
     publisher: Gizmochina
 ---
 
-Lenovo has launched the Legion C700 in China. It is a handheld built for streaming games, not for running them on the device. It plays games from Tencent's START cloud service, and it can stream your own Windows PC over your home network with a USB dongle (Lenovo calls this LEGION STREAM).
+Lenovo has launched the Legion C700 in China. It is a handheld built for streaming games, not for running them on the device. It plays games from Tencent's START cloud service, and it can stream your own Windows PC over your home network, which needs a separate streaming dock (Lenovo calls this LEGION STREAM).
 
 The official price in China is 2,199 yuan. At launch on September 8 it sold for 1,799 yuan. Outside China, the import store Giztop sells it for $399 (prices at time of writing).
 
@@ -37,7 +37,7 @@ The official price in China is 2,199 yuan. At launch on September 8 it sold for 
 | Memory | 8GB + 256GB |
 | OS | Android 16 |
 | Wireless | Wi-Fi 6E, Bluetooth 5.3 |
-| Controls | Hall-effect + TMR sticks |
+| Controls | TMR sticks, Hall-effect triggers |
 | Price | 2,199 yuan (China) / $399 (Giztop) |
 
 ## Why it is interesting

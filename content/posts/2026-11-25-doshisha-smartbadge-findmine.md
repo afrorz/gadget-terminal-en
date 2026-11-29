@@ -40,7 +40,7 @@ Doushisha is an Osaka maker of household goods. Its SmartBadge is a round "digit
 
 The badge itself is a screen and a pin. You send photos, GIFs or short videos from your phone. The app can add stickers, effects and video trimming. It can run a slideshow. Two badges can share images wirelessly, which Doushisha compares to swapping stickers.
 
-The Find My part is the new piece. Doushisha says registering the badge in the Find My app lets you see its location, and that it can alert you when you leave it behind. Use requires Apple devices. Doushisha adds that location checks follow the rules of Apple's network.
+The Find My part is the new piece. Doushisha says registering the badge in the Find My app lets you see its location, and that this helps you notice when you have left it behind. Use requires Apple devices. Doushisha adds that location checks follow the rules of Apple's network.
 
 Memory is small. 16MB holds a limited number of photos and short clips. We did not find an independent test of screen quality, battery life or tracking accuracy. The release does not give a battery size or charging method, and we could not confirm them.
 

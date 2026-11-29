@@ -92,7 +92,9 @@ def feed_fulltext() -> dict[str, str]:
 # Local-language feeds for launches outside China. (region, name, url[, must])
 # must: a regex the title has to match (for general news feeds, keep only launches).
 KR_LAUNCH = r"(출시|공개|선보|신제품|사전\s?예약|판매\s?시작)"
+CN_LAUNCH = r"(发布|上市|开售|首销|推出|新品|预售)"
 REGION_FEEDS = [
+    ("cn", "IT之家", "https://www.ithome.com/rss/", CN_LAUNCH),
     ("jp", "Kaden Watch", "https://kaden.watch.impress.co.jp/data/rss/1.0/kdw/feed.rdf"),
     ("jp", "PC Watch", "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"),
     ("jp", "AV Watch", "https://av.watch.impress.co.jp/data/rss/1.0/avw/feed.rdf"),

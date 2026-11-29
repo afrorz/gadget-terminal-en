@@ -3,7 +3,7 @@ title: "Recolte's Kedamatori is a USB-C fabric shaver with a six-blade head, sol
 slug: recolte-kedamatori-lint-remover
 date: 2026-11-23
 category: home
-summary: "Winners' recolte brand has launched a handheld rechargeable lint remover with six inner blades, a fan that sucks up fuzz and a small display. It costs 3,850 yen. We could not confirm an overseas sale."
+summary: "Winners' recolte brand has launched a new handheld rechargeable lint remover with six inner blades, a fan that sucks up fuzz and a small display. It costs 3,850 yen. We could not confirm an overseas sale."
 origin: jp
 availability: home-only
 product: "recolte Kedamatori"
@@ -19,7 +19,7 @@ sources:
     publisher: Kaden Watch
 ---
 
-Winners, a Tokyo appliance company, sells small kitchen and home goods under the recolte name. On 13 November 2026 it launched Kedamatori, a cordless lint remover. The name means "pill remover". It has a handle-type body.
+Winners, a Tokyo appliance company, sells small kitchen and home goods under the recolte name. On 13 November 2026 it launched a new Kedamatori, a cordless lint remover. The name means "pill remover". recolte has sold Kedamatori models before; this one has a handle-type body.
 
 ## Specs
 

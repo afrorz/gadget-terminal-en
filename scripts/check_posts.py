@@ -55,6 +55,28 @@ def check_online(fm: dict) -> list[str]:
     return errs
 
 
+def _norm(s: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def duplicate_of(path: Path, fm: dict) -> str:
+    """Another post about the same product (same `product`), or ''."""
+    me = _norm(str(fm.get("product") or ""))
+    if len(me) < 4:
+        return ""
+    for other in (ROOT / "content" / "posts").glob("*.md"):
+        if other.resolve() == path.resolve():
+            continue
+        m = re.match(r"^---\n(.*?)\n---\n", other.read_text(encoding="utf-8"), re.S)
+        try:
+            ofm = yaml.safe_load(m.group(1)) if m else {}
+        except yaml.YAMLError:
+            continue
+        if _norm(str((ofm or {}).get("product") or "")) == me:
+            return other.name
+    return ""
+
+
 def check(path: Path, online: bool = False) -> list[str]:
     errs: list[str] = []
     text = path.read_text(encoding="utf-8")
@@ -93,6 +115,9 @@ def check(path: Path, online: bool = False) -> list[str]:
             errs.append(f"bad video id {fm['video']} (use the 11-character YouTube ID)")
         if not fm.get("video_credit"):
             errs.append("video without video_credit")
+    dup = duplicate_of(path, fm)
+    if dup:
+        errs.append(f"same product as {dup}")
     if online:
         errs += check_online(fm)
 

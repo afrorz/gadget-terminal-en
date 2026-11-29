@@ -25,17 +25,17 @@ sources:
     publisher: Hermitage Akihabara
 ---
 
-Thanko is a Tokyo company known for small, odd gadgets. On 19 October 2026 it released the "Gaming Tekko Heater" (model TMMS26CBK). "Tekko" is the Japanese word for a hand guard. It is a heated glove with the fingers and palm left open. The price is 3,480 yen including tax, at time of writing, through Thanko's own shop and other online stores.
+Thanko is a Tokyo company known for small, odd gadgets. On 19 October 2026 it released the "Gaming Tekko Heater" (model TKUH26ABK on Thanko's own shop). "Tekko" is the Japanese word for a hand guard. It is a heated glove with the fingers and palm left open. The price is 3,480 yen including tax, at time of writing, through Thanko's own shop and other online stores.
 
 ## Specs
 
 | | |
 | --- | --- |
-| Model number | TMMS26CBK |
+| Model number | TKUH26ABK (Thanko shop) |
 | Size | 21 x 10 cm |
 | Weight | About 65g per pair |
 | Power | USB Type-C, 5V 2.0A or more |
-| Cable | About 148cm, L-shaped plug |
+| Cable | Two cables: about 90cm and about 50cm |
 | Heat levels | High about 50C, medium about 45C, low about 40C |
 | Run time | About 3 hours (high), 3.5 hours (medium), 4 hours (low), per Saiga NAK, with a 5,000mAh power bank at 15C |
 | Wrist size | 18 to 34cm |
@@ -46,9 +46,8 @@ Thanko is a Tokyo company known for small, odd gadgets. On 19 October 2026 it re
 
 Most heated gloves cover the whole hand. That makes a keyboard or controller feel clumsy. Thanko covers only the back of the hand and the wrist. Your fingertips and palm touch the mouse and keys directly. Thanko pitches it at PC gaming, desk work, instrument practice, camera work and model building.
 
-It is not rechargeable. It draws power over the USB cable, so you need a USB port or a power bank. Thanko says it cannot be washed in water because of the heating element. Wipe it with a wrung-out cloth.
+It is not rechargeable. It draws power over the USB cable, so you need a USB port or a power bank. Thanko says it cannot be washed in water because of the heating element. Wipe it with a cloth dampened with a mild detergent.
 
-Thanko has sold fingerless "Gaming Tekka" gloves in earlier years. Hermitage Akihabara says this is a separate product.
 
 ## Can you get it outside Japan?
 

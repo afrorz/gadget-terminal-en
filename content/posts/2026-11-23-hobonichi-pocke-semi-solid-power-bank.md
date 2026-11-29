@@ -5,7 +5,7 @@ date: 2026-11-23
 category: phones
 summary: "Hobonichi, the Tokyo maker of the Hobonichi Techo planner, will sell a 5000mAh semi-solid-state power bank with Qi2 wireless charging and quilted or checked covers on 1 December. It says overseas use is not covered by the warranty."
 origin: jp
-availability: import
+availability: home-only
 product: "Hobonichi POCKé"
 from: "HND Tokyo"
 thumbnail: "https://prcdn.freetls.fastly.net/release_image/43019/521/43019-521-740d95d11ecdceea9ddab0056d2d9cfe-1684x948.jpg"
@@ -51,9 +51,9 @@ The release lists iPhone 12 to iPhone 17 and iPhone Air as supported. Other MagS
 
 ## Can you get it outside Japan?
 
-**Possibly, but Hobonichi itself says overseas use is not covered by the warranty.**
+**Probably not. Power banks are hard to ship out of Japan, and Hobonichi says overseas use is not covered by the warranty.**
 
-- **Where:** The sale is announced for the Hobonichi online store and two Tokyo shops. Hobonichi's English help pages say its store ships to many countries, and that some products cannot be shipped overseas. We could not confirm whether POCKé is shipped abroad. A Japanese proxy shopping service is another route, but we did not check one.
+- **Where:** The sale is announced for the Hobonichi online store and two Tokyo shops. Hobonichi's English help pages say its store ships to many countries, and that some products cannot be shipped overseas. We could not confirm whether POCKé is shipped abroad. Proxy and forwarding services are unlikely to help: Japan Post does not accept standalone power banks for international mail, and services such as Buyee, ZenMarket and Tenso generally refuse to forward them.
 - **The catch:** The release says problems caused by use overseas are not covered by the warranty. The 5V and 9V USB-C input works with common chargers. We could not confirm FCC or CE marks, and we found no regulatory filing for the Qi2 transmitter.
 - **Global version:** We could not confirm any English page for POCKé or any overseas launch plan.
 - **Alternatives you can buy locally:** Magnetic Qi2 power banks are sold by many brands in most markets. We did not compare them. None that we know of use a swappable fabric cover.
