@@ -38,7 +38,7 @@ The press release was issued on November 17. Kaden Watch, a Japanese appliance s
 | Memorial tablets | Up to four, sold separately |
 | Price | 495,000 yen including tax, at time of writing |
 
-The press release does not list screen specifications. It lists storage as "64" with an unclear unit, so we do not give a figure.
+The press release does not list screen specifications. Kaden Watch gives the built-in storage as 64GB.
 
 ## Why it is interesting
 
@@ -48,7 +48,6 @@ When someone stands in front of the unit, the motion sensor starts the display. 
 
 Memorial tablets can be added for 46,200 yen each including tax, and that price covers the tablet, engraving and shipping. The unit also has a storage space for keepsakes.
 
-The price rose from earlier plans. Reports from 2025 said about 350,000 yen. The launch price is higher. We found no explanation from the company.
 
 ## Can you get it outside Japan?
 

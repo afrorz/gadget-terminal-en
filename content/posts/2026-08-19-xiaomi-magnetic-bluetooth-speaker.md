@@ -39,7 +39,9 @@ Xiaomi has opened crowdfunding on Xiaomi Youpin, its China-only shopping platfor
 
 A magnetic ring and a Hall sensor sit in the base. Snap it onto a MagSafe iPhone (iPhone 12 or later) and it switches on. Pull it off and it goes to sleep. You don't have to reconnect Bluetooth each time. Android users get a magnetic ring in the box to stick on the back of their phone. It also sticks to fridges and metal pegboards.
 
-This is still a crowdfunding campaign, not a shipping product. Xiaomi is a large company, so the risk of it never shipping is lower than with a typical Kickstarter project. But the funding goal and backer count were not published in the reports we checked.
+When we wrote this in August, it was a crowdfunding campaign, not a shipping product. Xiaomi is a large company, so the risk of it never shipping was lower than with a typical Kickstarter project.
+
+*Update, 29 November 2026: later reports say the campaign has ended and the speaker has gone on sale in China. We have not confirmed the final price or backer numbers.*
 
 ## Can you get it outside China?
 

@@ -20,9 +20,6 @@ sources:
   - title: "Neuer Gaming-Handheld kommt: GPDs Win Mini Ultra setzt auf Intels Arc G3 Extreme"
     url: https://www.pcgameshardware.de/Handheld-PC-Hardware-279763/News/Neuer-Gaming-Handheld-GPD-Win-Mini-Ultra-Intel-Arc-G3-Extreme-1558408/
     publisher: PC Games Hardware
-  - title: "GPD teases WIN Mini Ultra with Intel Arc G3 Extreme, larger 8-inch screen incoming"
-    url: https://www.tweaktown.com/news/114379/gpd-teases-win-mini-ultra-with-intel-arc-g3-extreme-larger-8-inch-screen-incoming/index.html
-    publisher: TweakTown (search summary only; the page returned 403 and we did not read it)
   - title: "GPD Publishes Full WIN Mini Ultra Specs, Pricing Still Under Wraps"
     url: https://www.techpowerup.com/354917/gpd-publishes-full-win-mini-ultra-specs-pricing-still-under-wraps
     publisher: TechPowerUp (summary seen in a news digest only; the page returned 403 and we did not read it)
@@ -48,13 +45,13 @@ GPD has now published a full spec sheet on its global site. The figures below co
 | Size and weight | 182.5 × 133 × 30mm, 845g |
 | Price | Not announced |
 
-GPD's own 3DMark test, as reported by TweakTown, gave a Time Spy score of 7,399. The same test gave 4,180 for the Core Ultra 7 258V. These are company figures. We found no independent tests.
+We could not confirm any benchmark figures, and we found no independent tests.
 
 ## Why it is interesting
 
-The 12 Xe3 graphics cores are the headline. If GPD's numbers hold up, this would be a large step up in graphics over the earlier WIN Mini.
+The 12 Xe3 graphics cores are the headline. If they perform as Intel suggests, this would be a large step up in graphics over the earlier WIN Mini.
 
-It is also much heavier. At 845g it is far from the 555g of the 2025 WIN Mini, as listed by TweakTown. That makes it a different kind of device from the pocketable original.
+It is also heavy for its size. At 845g it is a different kind of device from the pocketable original.
 
 The two USB4 v2 ports are unusual. GPD says they can drive its G1 and G2 external graphics docks.
 

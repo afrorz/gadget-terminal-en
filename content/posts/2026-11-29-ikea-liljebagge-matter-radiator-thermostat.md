@@ -40,7 +40,7 @@ IKEA's Liljebagge is a smart thermostat head that screws onto a water radiator v
 
 ## Why it is interesting
 
-The price. IKEA lists it at 14.99 euros in Germany, at time of writing. Heise says IKEA has not confirmed that price and it could still change. In Belgium the price is 19.99 euros, according to Tweakers and IKEA's Belgian page. Tweakers reports the Netherlands launch in January at 19.99 euros as well. IKEA gave no reason for the gap. Heise reports 199 kronor in Sweden, at time of writing.
+The price. IKEA lists it at 14.99 euros in Germany, at time of writing. Heise says IKEA has not confirmed that price and it could still change. In Belgium the price is 19.99 euros at time of writing, according to Tweakers and IKEA's Belgian page. Tweakers reports a Netherlands launch in January; we could not open that page to confirm the price. IKEA gave no reason for the gap. Heise reports 199 kronor in Sweden, at time of writing.
 
 Heise compares it with other makers. It says Bosch, Homematic IP and Tado cost several times as much, even on sale. TP-Link's KE100 is around 30 euros and needs its own hub. Cheap Zigbee heads from Sonoff or Tuya are in a similar range but need a Zigbee gateway.
 
@@ -50,7 +50,7 @@ It also works without any smart home. If the network drops, it keeps the last se
 
 **Not that we could confirm. It is a European launch, and the rollout is still going.**
 
-- **Where:** IKEA Sweden and IKEA Belgium sell it now. IKEA Germany plans sales at the start of 2027, and a few German stores were reported to list it early. The Netherlands is due in January, per Tweakers. We could not confirm a date for other countries.
+- **Where:** IKEA Sweden and IKEA Belgium sell it now. IKEA Germany plans sales at the start of 2027. The Netherlands is reportedly due in January. We could not confirm a date for other countries.
 - **The catch:** IKEA's product pages we read are for European shops. We found no US, UK or Asia listing. It fits water radiator valves, so it is no use with electric or forced-air heating. We could not confirm how many valve types the six adapters cover.
 - **Global version:** We could not confirm one.
 - **Shipping:** IKEA does not ship across borders from these shops as far as we could confirm. Buying in Germany or Belgium and carrying it home is the realistic route. Check the price again, since it differs by country.
