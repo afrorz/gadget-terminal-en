@@ -125,6 +125,11 @@
    - WebSearch で「<ブランド> <型番>」を `allowed_domains: ["youtube.com"]` で探す
    - **その製品そのものの動画だけ。** 同じブランドの別の型番・前の世代の動画は使わない。見つからなければ付けない
    - メーカー公式チャンネル > 実機を触っているレビュー の順に選ぶ
+   - **文字と読み上げだけのスライド動画は使わない**(実機が映っていない物。「launch overview」「launch short」のような
+     ニュース読み上げ動画)。カードの表紙が文字だけになり、画像が出ていないように見える(2026-12-13 本人の指摘。
+     Max Herrera というチャンネルの動画を2本使っていた)。サムネイル
+     `https://i.ytimg.com/vi/<ID>/hqdefault.jpg` を curl で /tmp に保存して Read で見て、製品そのものが写っているかを確かめる
+   - チャンネル `Max Herrera` の動画は使わない
    - 動画 ID(11文字)が実在するかを
      `curl -s "https://www.youtube.com/oembed?url=https%3A//www.youtube.com/watch%3Fv%3D<ID>&format=json"` で確かめ、
      返ってきた `title` が製品名を含むこと、`author_name` をチャンネル名として使う

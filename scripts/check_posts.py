@@ -115,6 +115,9 @@ def check(path: Path, online: bool = False) -> list[str]:
             errs.append(f"bad video id {fm['video']} (use the 11-character YouTube ID)")
         if not fm.get("video_credit"):
             errs.append("video without video_credit")
+        # text-and-narration slideshow channels: the card shows only text, not the product
+        if re.search(r"Max Herrera", str(fm.get("video_credit", "")), re.I):
+            errs.append("video is a text slideshow, not the product (banned channel)")
     dup = duplicate_of(path, fm)
     if dup:
         errs.append(f"same product as {dup}")

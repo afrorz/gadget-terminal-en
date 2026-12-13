@@ -8,8 +8,8 @@ origin: cn
 availability: home-only
 product: "Mijia Curtain Companion"
 from: "PEK Beijing"
-video: wMrxiZ81TMY
-video_credit: "Max Herrera on YouTube (launch overview)"
+thumbnail: "https://img14.360buyimg.com/n0/jfs/t1/596467/24/10985/105100/6b166564F3372af2c/0083438438e3c203.jpg"
+thumbnail_credit: "Xiaomi official store on JD.com"
 sources:
   - title: "小米推出米家窗帘伴侣卷帘版:兼容罗马帘/百叶帘等帘型、4个月续航,349元"
     url: https://tech.ifeng.com/c/8ygj5tNPROs

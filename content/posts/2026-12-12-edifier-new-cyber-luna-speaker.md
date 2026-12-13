@@ -8,8 +8,8 @@ origin: cn
 availability: home-only
 product: "Edifier New Cyber Luna"
 from: "PEK Beijing"
-video: YIqHNnKVfcM
-video_credit: "Max Herrera on YouTube (launch short)"
+thumbnail: "https://img14.360buyimg.com/n0/jfs/t1/598479/30/8135/103225/6b17ca13F3ce39550/00833203201a825c.jpg"
+thumbnail_credit: "Edifier official store on JD.com"
 sources:
   - title: "漫步者 NEW CYBER 星曜娘限定联名款音箱发布：内置立体手办，到手 1469 元"
     url: https://www.ithome.com/1/039/128.htm
