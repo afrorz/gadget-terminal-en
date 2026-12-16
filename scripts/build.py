@@ -455,6 +455,10 @@ Every article ends with a section called *Can you get it outside (country)?* It 
 ## Who we are
 
 Gadget Terminal is run by {author}, the publisher of the [Japanese edition]({ja_url}). Contact: {email}
+
+## For makers and PR teams
+
+If you are launching a product in one country and want readers elsewhere to know about it, write to [press@gadgetterminal.com](mailto:press@gadgetterminal.com). Press releases, official photos, spec sheets and launch dates are welcome. Please tell us which countries it will be sold in. Sending us information does not guarantee coverage, and we do not accept payment for articles.
 """
 
 PRIVACY = """This site is operated by {author}.
